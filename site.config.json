@@ -1,9 +1,9 @@
 {
-  "title": "Team 3467 Log Viewer",
-  "teamNumber": 3467,
+  "title": "Team 6324 Log Viewer",
+  "teamNumber": 6324,
   "logSources": [
     {
-      "repo": "WHS-FRC-3467/logs-2026",
+      "repo": "SalemRobotics/logs-2026",
       "branch": "main",
       "folder": "2026"
     }
